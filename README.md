@@ -1,6 +1,6 @@
 **Lab Report (PDF):** [Lab_Report_FPGA_MicroGPU_Core.pdf](docs/Lab_Report_FPGA_MicroGPU_Core.pdf)
 
-# FPGA MicroGPU Core (VHDL / Quartus)
+# FPGA 8-bit CPU Core (VHDL / Quartus)
 
 A small processor-style hardware system built in **Intel Quartus** using **VHDL and block diagrams**, where different components work together to process 8-bit data. It includes register units to store inputs, an FSM that steps through control states, decoder logic that selects operations, and an ALU that performs arithmetic and logic functions like addition, subtraction, shifts, rotations, and comparisons. As the FSM changes state, it automatically switches the ALU operation, letting the system cycle through multiple instructions on its own. The full design is connected at the top level and verified using waveform simulation and FPGA compilation.
 
