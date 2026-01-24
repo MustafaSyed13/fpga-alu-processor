@@ -21,9 +21,6 @@ A small processor-style hardware system built in **Intel Quartus** using **VHDL 
 - `images/` → screenshots used in this README  
 - `docs/` → lab report PDF  
 
-## Screenshots
-### Extra Screenshot
-![Extra Screenshot](images/Screenshot_2026-01-24_160836.png)
 
 ### Top-Level System Schematic
 ![Top Level Block Diagram](images/block_diagram.png)
