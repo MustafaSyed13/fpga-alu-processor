@@ -3,8 +3,8 @@
 
 # FPGA MicroGPU Core (VHDL / Quartus)
 
-A small FPGA-oriented “micro GPU / micro-processor” style core built in **Quartus** using **VHDL + block diagrams**.  
-Includes an **8-bit ALU**, **decoder logic**, and an **FSM-based control unit**, validated using waveform simulation.
+This project is a small processor-style hardware system built in Intel Quartus using VHDL and block diagrams, where different components work together to process 8-bit data. It includes register units to store inputs, an FSM that steps through control states, decoder logic that selects operations, and an ALU that performs arithmetic and logic functions like addition, subtraction, shifts, rotations, and comparisons. As the FSM changes state, it automatically switches the ALU operation, letting the system run through multiple instructions on its own. The full design is connected at the top level and tested using waveform simulation and FPGA compilation to confirm that each operation behaves correctly.
+
 
 ## What’s inside
 - **ALU (8-bit)**: arithmetic + logic operations
@@ -35,12 +35,4 @@ Includes an **8-bit ALU**, **decoder logic**, and an **FSM-based control unit**,
 **ALU Test 3**  
 ![ALU Waveform 3](images/alu3_waveform.png)
 
-## How to Open (Quartus)
-1. Open Quartus
-2. Load the project: `FPGA_MicroGPU_Core.qpf`
-3. Compile and run functional simulation
 
-## Tools
-- Intel Quartus
-- VHDL
-- Block Diagram / Symbol generation
