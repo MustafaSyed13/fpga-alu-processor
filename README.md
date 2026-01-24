@@ -1,3 +1,6 @@
+
+**Lab Report (PDF):** [Lab_Report_FPGA_MicroGPU_Core.pdf](docs/Lab_Report_FPGA_MicroGPU_Core.pdf)
+
 # FPGA MicroGPU Core (VHDL / Quartus)
 
 A small FPGA-oriented “micro GPU / micro-processor” style core built in **Quartus** using **VHDL + block diagrams**.  
